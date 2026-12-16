@@ -7,7 +7,7 @@
 </a>
 
 <p>
-  <a href="https://marcell-almasi.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://almasimarcell.dev"><img src="https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/marcell-almasi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:almasimarcell@gmail.com"><img src="https://img.shields.io/badge/Email-2CB67D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=Marcellokah&style=for-the-badge&color=00D1FF&label=PROFILE+VIEWS" alt="Profile views" />
@@ -22,6 +22,7 @@ const marcell = {
   role: "Full-stack developer",
   company: "@SpartanCode",
   location: "Budapest, Hungary 🇭🇺",
+  website: "almasimarcell.dev",
   dayJob: "Government e-services on a low-code platform — Vue, Node, MariaDB, MongoDB, Kubernetes",
   sideQuests: ["AI document extraction", "LLM agents", "Spotify automation", "browser games"],
   currentlyLearning: ["agentic workflows", "LLM evals", "infrastructure as code"],
@@ -51,6 +52,19 @@ const marcell = {
 ## 🚀 Featured projects
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🌐 <a href="https://almasimarcell.dev">Portfolio</a></h3>
+      <p>Monochrome noir, Apple-style personal site in Astro — bilingual, Lighthouse 100, 1000+ e2e tests, deployed on Cloudflare.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white" />
+        <img src="https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white" />
+      </p>
+      <a href="https://almasimarcell.dev">▶ Live site</a> · <a href="https://github.com/Marcellokah/portfolio">Source</a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🧪 <a href="https://github.com/Marcellokah/ChemRisk">ChemRisk</a></h3>
@@ -87,7 +101,7 @@ const marcell = {
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🌐 <a href="https://github.com/Marcellokah/3d-portfolio">3D Portfolio</a></h3>
+      <h3>🌐 <a href="https://github.com/Marcellokah/3d-portfolio">3D Portfolio (2023, my first)</a></h3>
       <p>My portfolio with interactive 3D models, smooth animations and a working contact form.</p>
       <p>
         <img src="https://img.shields.io/badge/React-149ECA?logo=react&logoColor=white" />
