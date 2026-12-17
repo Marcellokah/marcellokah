@@ -17,6 +17,8 @@
 
 ## 👋 About me
 
+I'm **Marcell Almási** (in Hungarian: *Almási Marcell*), a full-stack developer in Budapest. My portfolio with case studies is at **[almasimarcell.dev](https://almasimarcell.dev)**.
+
 ```ts
 const marcell = {
   role: "Full-stack developer",
